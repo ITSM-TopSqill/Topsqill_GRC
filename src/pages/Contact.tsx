@@ -4,14 +4,14 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Card, CardContent } from "@/components/ui/card";
 import { Label } from "@/components/ui/label";
-import { 
-  Select, 
-  SelectContent, 
-  SelectGroup, 
-  SelectItem, 
-  SelectLabel, 
-  SelectTrigger, 
-  SelectValue 
+import {
+  Select,
+  SelectContent,
+  SelectGroup,
+  SelectItem,
+  SelectLabel,
+  SelectTrigger,
+  SelectValue
 } from "@/components/ui/select";
 import { Mail, Phone, MapPin, Clock } from "lucide-react";
 
@@ -71,7 +71,7 @@ export default function ContactPage() {
             {/* Contact Information */}
             <div className="md:col-span-1 space-y-8">
               <h2 className="text-2xl font-bold mb-6">Contact Information</h2>
-              
+
               <Card>
                 <CardContent className="p-6">
                   <div className="flex items-start space-x-4">
@@ -81,8 +81,8 @@ export default function ContactPage() {
                     <div>
                       <h3 className="font-semibold mb-1">Office Address</h3>
                       <p className="text-gray-600">
-                        123 Security Ave, Suite 500<br />
-                        Cyber City, CS 12345
+                        Address B-449 , Bhutani Technopark , Sector 127 , Noida-201313
+
                       </p>
                     </div>
                   </div>
@@ -97,7 +97,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <h3 className="font-semibold mb-1">Phone Number</h3>
-                      <p className="text-gray-600">+1 (555) 123-4567</p>
+                      <p className="text-gray-600">+91 9355135887</p>
                     </div>
                   </div>
                 </CardContent>
@@ -111,7 +111,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <h3 className="font-semibold mb-1">Email Address</h3>
-                      <p className="text-gray-600">contact@securegrc.com</p>
+                      <p className="text-gray-600">info@topsqill.com</p>
                     </div>
                   </div>
                 </CardContent>
@@ -126,8 +126,8 @@ export default function ContactPage() {
                     <div>
                       <h3 className="font-semibold mb-1">Business Hours</h3>
                       <p className="text-gray-600">
-                        Monday - Friday: 9:00 AM - 5:00 PM<br />
-                        Saturday & Sunday: Closed
+                        Monday - Saturday: 9:00 AM - 6:00 PM<br />
+                        Sunday: Closed
                       </p>
                     </div>
                   </div>
@@ -140,57 +140,57 @@ export default function ContactPage() {
               <Card>
                 <CardContent className="p-8">
                   <h2 className="text-2xl font-bold mb-6">Send Us a Message</h2>
-                  
+
                   <form onSubmit={handleSubmit} className="space-y-6">
                     <div className="grid md:grid-cols-2 gap-6">
                       <div className="space-y-2">
                         <Label htmlFor="name">Full Name</Label>
-                        <Input 
-                          id="name" 
-                          name="name" 
-                          placeholder="John Doe" 
-                          value={formData.name} 
-                          onChange={handleChange} 
-                          required 
+                        <Input
+                          id="name"
+                          name="name"
+                          placeholder="Enter name"
+                          value={formData.name}
+                          onChange={handleChange}
+                          required
                         />
                       </div>
-                      
+
                       <div className="space-y-2">
                         <Label htmlFor="email">Email Address</Label>
-                        <Input 
-                          id="email" 
-                          name="email" 
-                          type="email" 
-                          placeholder="john@example.com" 
-                          value={formData.email} 
-                          onChange={handleChange} 
-                          required 
+                        <Input
+                          id="email"
+                          name="email"
+                          type="email"
+                          placeholder="Enter email"
+                          value={formData.email}
+                          onChange={handleChange}
+                          required
                         />
                       </div>
-                      
+
                       <div className="space-y-2">
                         <Label htmlFor="company">Company</Label>
-                        <Input 
-                          id="company" 
-                          name="company" 
-                          placeholder="Your Company" 
-                          value={formData.company} 
-                          onChange={handleChange} 
+                        <Input
+                          id="company"
+                          name="company"
+                          placeholder="Your Company"
+                          value={formData.company}
+                          onChange={handleChange}
                         />
                       </div>
-                      
+
                       <div className="space-y-2">
                         <Label htmlFor="phone">Phone Number</Label>
-                        <Input 
-                          id="phone" 
-                          name="phone" 
-                          placeholder="+1 (555) 123-4567" 
-                          value={formData.phone} 
-                          onChange={handleChange} 
+                        <Input
+                          id="phone"
+                          name="phone"
+                          placeholder="Enter phone number"
+                          value={formData.phone}
+                          onChange={handleChange}
                         />
                       </div>
                     </div>
-                    
+
                     <div className="space-y-2">
                       <Label htmlFor="service">Service You're Interested In</Label>
                       <Select onValueChange={handleServiceChange} value={formData.service}>
@@ -209,20 +209,20 @@ export default function ContactPage() {
                         </SelectContent>
                       </Select>
                     </div>
-                    
+
                     <div className="space-y-2">
                       <Label htmlFor="message">Your Message</Label>
-                      <Textarea 
-                        id="message" 
-                        name="message" 
-                        placeholder="Please describe how we can help you..." 
-                        value={formData.message} 
-                        onChange={handleChange} 
-                        required 
-                        className="min-h-[150px]" 
+                      <Textarea
+                        id="message"
+                        name="message"
+                        placeholder="Please describe how we can help you..."
+                        value={formData.message}
+                        onChange={handleChange}
+                        required
+                        className="min-h-[150px]"
                       />
                     </div>
-                    
+
                     <Button type="submit" size="lg" className="w-full md:w-auto">
                       Submit Request
                     </Button>
@@ -243,7 +243,7 @@ export default function ContactPage() {
               Visit our office to meet with our GRC experts in person
             </p>
           </div>
-          
+
           <div className="bg-gray-200 rounded-lg overflow-hidden h-[400px] flex items-center justify-center">
             <div className="text-center p-6">
               <h3 className="text-xl font-semibold mb-2">Map Placeholder</h3>

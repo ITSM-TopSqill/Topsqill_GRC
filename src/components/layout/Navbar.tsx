@@ -22,10 +22,15 @@ export default function Navbar() {
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-2">
-            <div className="bg-gradient-to-r from-blue-600 to-indigo-600 w-8 h-8 rounded-md flex items-center justify-center">
-              <span className="font-bold text-white">GRC</span>
+            <img
+              src="https://static.wixstatic.com/media/438a8e_5a9b9a13a06c4b8ea2926581208e266f~mv2.png/v1/crop/x_21,y_28,w_835,h_834/fill/w_134,h_136,fp_0.50_0.50,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/TopSqillStatics%20(17).png"
+              alt="Topsqill Logo"
+              className="h-14 w-14 object-contain"
+            />
+            <div className="bg-gradient-to-r from-blue-600 to-indigo-600 w-36 h-10 rounded-md flex items-center justify-center mt-2">
+              <span className="font-bold text-white">Topsqill GRC</span>
             </div>
-            <span className="font-bold text-xl">SecureGRC</span>
+            {/* <span className="font-bold text-xl">SecureGRC</span> */}
           </Link>
 
           {/* Desktop Navigation */}
@@ -180,8 +185,8 @@ export default function Navbar() {
             </Link>
             <div className="pt-2">
               <Button asChild className="w-full">
-                <Link 
-                  to="/contact" 
+                <Link
+                  to="/contact"
                   onClick={() => setMobileMenuOpen(false)}
                 >
                   Contact Us
